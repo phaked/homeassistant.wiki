@@ -38,9 +38,9 @@ homeassistant:
 
 Restart Home Assistant.
 
-Open the Lovelace UI and add a Manual Card. 
+Open the Lovelace UI and add a Manual card. 
 
 Copy the lines of examples/sleep_timer/sleep_timer_card.yaml to the web editor and save the card.
 
 ## Troubleshooting
-Check the Home Assistant and AppDaemon log for error and info messages.
+Check the Home Assistant and AppDaemon logs for error and info messages.

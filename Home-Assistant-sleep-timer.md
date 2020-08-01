@@ -1,1 +1,1 @@
-![](/images/timer.png)
+[[/images/timer.png]]

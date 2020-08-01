@@ -12,11 +12,11 @@ You can control the timer using a Lovelace UI entities card. Check out the examp
 * Home Assistant 4.0.3 (tested)
 
 ## Installation
-Copy example/sleep_timer.yaml to your Home Assistant config directory.
+Copy example/sleep_timer/sleep_timer.yaml to your Home Assistant config directory.
 
-Copy examples/sleep_timer.py to your appdaemonn/apps directory.
+Copy examples/sleep_timer/sleep_timer.py to your appdaemonn/apps directory.
 
-Append the lines in examples/apps.yaml to the appdaemon/apps.yaml.
+Append the lines in examples/sleep_timer/apps.yaml to the appdaemon/apps.yaml.
 
 Replace the entities switch.bedroom_media_switch and light.bedroom_light with the entities that should be turned off.
 
@@ -35,5 +35,9 @@ homeassistant:
     sleep_timer: !include sleep_timer.yaml
 
 ```
+
+Restart Home Assistant.
+Open the Lovelace UI and add a Manual Card. Copy the lines of examples/sleep_timer/sleep_timer_card.yaml to the web editor and save the card.
+
 ## Troubleshooting
 Check the Home Assistant and AppDaemon log for error and info messages.
